@@ -813,6 +813,167 @@
       "prefix": "울산교통사고변호사",
       "keyword": "교통사고 33,660",
       "angle": "보험으로 끝나는 사고와 형사가 따라붙는 사고의 경계"
+    },
+    {
+      "slug": "pohang-lawyer-court-guide",
+      "category": "법률상담 칼럼",
+      "prefix": "포항변호사",
+      "keyword": "포항변호사 1,730",
+      "angle": "포항 사건은 대구지법 포항지원으로 간다 — 울산과 관할이 다른 점"
+    },
+    {
+      "slug": "pohang-criminal-summons",
+      "category": "형사사건 칼럼",
+      "prefix": "포항형사변호사",
+      "keyword": "포항변호사 1,730",
+      "angle": "포항에서 출석요구서를 받았을 때 첫 조사까지의 순서"
+    },
+    {
+      "slug": "pohang-industrial-accident",
+      "category": "산재 칼럼",
+      "prefix": "포항산재변호사",
+      "keyword": "포항변호사 1,730",
+      "angle": "제철 현장 산재 — 하청 소속일 때 신청 주체가 누구인가"
+    },
+    {
+      "slug": "pohang-divorce-consult",
+      "category": "이혼소송 칼럼",
+      "prefix": "포항이혼변호사",
+      "keyword": "포항이혼전문변호사 1,100",
+      "angle": "포항에서 이혼 소송을 낼 때 관할과 준비 서류"
+    },
+    {
+      "slug": "gimhae-lawyer-court-guide",
+      "category": "법률상담 칼럼",
+      "prefix": "김해변호사",
+      "keyword": "김해변호사 1,580",
+      "angle": "김해 사건은 창원지법으로 간다 — 부산이 아니라는 점"
+    },
+    {
+      "slug": "gimhae-criminal-response",
+      "category": "형사사건 칼럼",
+      "prefix": "김해형사변호사",
+      "keyword": "김해변호사 1,580",
+      "angle": "김해에서 경찰 연락을 받았을 때 관할서와 다음 절차"
+    },
+    {
+      "slug": "gimhae-divorce-procedure",
+      "category": "이혼소송 칼럼",
+      "prefix": "김해이혼변호사",
+      "keyword": "김해변호사 1,580",
+      "angle": "김해 이혼 사건의 관할 가정법원과 조정 절차"
+    },
+    {
+      "slug": "gyeongju-real-estate-dispute",
+      "category": "부동산 칼럼",
+      "prefix": "경주부동산변호사",
+      "keyword": "경주변호사 3,990",
+      "angle": "경주 토지·농지 분쟁에서 먼저 확인할 서류"
+    },
+    {
+      "slug": "gyeongju-inheritance-land",
+      "category": "상속 칼럼",
+      "prefix": "경주상속변호사",
+      "keyword": "경주변호사 3,990",
+      "angle": "경주 상속에서 자주 걸리는 농지와 종중 재산"
+    },
+    {
+      "slug": "ulsan-industrial-safety-act",
+      "category": "산재 칼럼",
+      "prefix": "울산산재변호사",
+      "keyword": "산업안전보건법 32,840",
+      "angle": "산업안전보건법 위반으로 조사를 받게 되는 순간과 사업주 책임선"
+    },
+    {
+      "slug": "ulsan-workers-comp-basics",
+      "category": "산재 칼럼",
+      "prefix": "울산산재변호사",
+      "keyword": "산재보험 28,500",
+      "angle": "산재보험으로 되는 것과 안 되는 것 — 회사 동의가 필요한지부터"
+    },
+    {
+      "slug": "ulsan-serious-accident-act",
+      "category": "산재 칼럼",
+      "prefix": "울산산재변호사",
+      "keyword": "중대재해처벌법 13,680",
+      "angle": "중대재해처벌법이 적용되는 규모와 경영책임자의 범위"
+    },
+    {
+      "slug": "ulsan-comprehensive-wage",
+      "category": "노동 칼럼",
+      "prefix": "울산노동변호사",
+      "keyword": "포괄임금제 11,260",
+      "angle": "포괄임금제라도 못 덮는 수당 — 계산서를 받아 보는 법"
+    },
+    {
+      "slug": "ulsan-annual-leave-dispute",
+      "category": "노동 칼럼",
+      "prefix": "울산노동변호사",
+      "keyword": "연차 12,070",
+      "angle": "연차수당 미지급 — 퇴사하고 나서도 청구가 되는지"
+    },
+    {
+      "slug": "ulsan-commute-accident-claim",
+      "category": "산재 칼럼",
+      "prefix": "울산산재변호사",
+      "keyword": "산재보험 28,500",
+      "angle": "출퇴근 재해로 인정되는 경로와 벗어나는 경로"
+    },
+    {
+      "slug": "ulsan-subcontract-accident",
+      "category": "산재 칼럼",
+      "prefix": "울산산재변호사",
+      "keyword": "산업안전보건법 32,840",
+      "angle": "하청 노동자가 다쳤을 때 원청에 물을 수 있는 범위"
+    },
+    {
+      "slug": "ulsan-occupational-disease",
+      "category": "산재 칼럼",
+      "prefix": "울산산재변호사",
+      "keyword": "산재보험 28,500",
+      "angle": "직업병은 퇴사 뒤에도 신청이 되는가 — 입증에 필요한 기록"
+    },
+    {
+      "slug": "ulsan-info-disclosure-request",
+      "category": "형사사건 칼럼",
+      "prefix": "울산형사변호사",
+      "keyword": "정보공개청구 43,500",
+      "angle": "수사기록 정보공개청구 — 언제부터 열람이 되고 무엇이 가려지나"
+    },
+    {
+      "slug": "ulsan-safety-education-fine",
+      "category": "노동 칼럼",
+      "prefix": "울산노동변호사",
+      "keyword": "산업안전보건교육 20,780",
+      "angle": "안전보건교육 미실시 과태료 — 사업주가 먼저 챙길 기록"
+    },
+    {
+      "slug": "ulsan-workers-comp-rejected",
+      "category": "산재 칼럼",
+      "prefix": "울산산재변호사",
+      "keyword": "산재보험 28,500",
+      "angle": "산재 불승인을 받았을 때 심사청구와 재심사의 기한"
+    },
+    {
+      "slug": "ulsan-wage-arrears-complaint",
+      "category": "노동 칼럼",
+      "prefix": "울산노동변호사",
+      "keyword": "연차 12,070",
+      "angle": "임금체불 진정 — 노동청에 넣기 전에 모아 둘 것"
+    },
+    {
+      "slug": "ulsan-disability-grade-appeal",
+      "category": "산재 칼럼",
+      "prefix": "울산산재변호사",
+      "keyword": "산재보험 28,500",
+      "angle": "장해등급이 낮게 나왔을 때 다시 볼 수 있는 길"
+    },
+    {
+      "slug": "ulsan-accident-criminal-civil",
+      "category": "산재 칼럼",
+      "prefix": "울산산재변호사",
+      "keyword": "중대재해처벌법 13,680",
+      "angle": "산재가 형사와 민사로 갈라질 때 — 합의가 형사에 미치는 영향"
     }
   ]
 }
