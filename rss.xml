@@ -5,8 +5,24 @@
     <link>https://ulsanlawyer.kr/</link>
     <description>울산 형사·민사·이혼·성범죄·부동산 사건의 법률 칼럼과 성공사례</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:00:00 GMT</lastBuildDate>
     <atom:link href="https://ulsanlawyer.kr/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>김해형사변호사 경찰에서 전화가 왔다면, 관할서 확인부터 다음 절차까지</title>
+      <link>https://ulsanlawyer.kr/columns/gimhae-criminal-response</link>
+      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/gimhae-criminal-response</guid>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
+      <category>형사사건 칼럼</category>
+      <description>김해에서 수사기관 연락을 받았을 때 통화에서 확인할 것과 말하지 않을 것, 김해중부·김해서부로 갈리는 조사 경로, 송치 이후 창원지방검찰청과 창원지방법원으로 이어지는 단계를 순서대로 정리했습니다.</description>
+    </item>
+    <item>
+      <title>김해변호사 김해 사건은 부산이 아니라 창원지방법원입니다</title>
+      <link>https://ulsanlawyer.kr/columns/gimhae-lawyer-court-guide</link>
+      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/gimhae-lawyer-court-guide</guid>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
+      <category>법률상담 칼럼</category>
+      <description>김해에서 생긴 사건이 부산지방법원이 아니라 창원지방법원으로 가는 이유, 김해에 법원 지원이 없어 본원과 시법원으로 나뉘는 구조, 김해중부·김해서부경찰서로 갈리는 조사 경로와 항소심의 관할을 정리했습니다.</description>
+    </item>
     <item>
       <title>포항이혼변호사 이혼소송 관할과 준비 서류, 어디에 무엇을 낼까</title>
       <link>https://ulsanlawyer.kr/columns/pohang-divorce-consult</link>
@@ -230,22 +246,6 @@
       <pubDate>Thu, 12 Nov 2026 15:00:00 GMT</pubDate>
       <category>이혼소송 칼럼</category>
       <description>양산 거주 부부의 가사사건이 왜 울산지방법원에서 심리되는지, 부부 주소에 따라 관할이 달라지는 순서를 정리했습니다. 조정을 먼저 거치는 이유와 조정기일 진행, 조정조서의 효력, 불성립 이후의 절차까지 순서대로 설명합니다.</description>
-    </item>
-    <item>
-      <title>양산변호사 경찰은 양산 법원은 울산, 관할이 갈리는 이유</title>
-      <link>https://ulsanlawyer.kr/columns/yangsan-lawyer-case-entrust</link>
-      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/yangsan-lawyer-case-entrust</guid>
-      <pubDate>Thu, 12 Nov 2026 15:00:00 GMT</pubDate>
-      <category>법률상담 칼럼</category>
-      <description>양산 사건이 울산지방법원과 울산지방검찰청으로 오는 이유, 경찰과 행정처분만 경상남도로 갈리는 구조, 양산시법원에서 끝나는 사건과 본원으로 넘어가는 사건을 순서대로 정리했습니다.</description>
-    </item>
-    <item>
-      <title>자동차처분금지가처분 인용, 차량 처분을 막은 사례</title>
-      <link>https://ulsanlawyer.kr/cases/automobile-disposition-prohibition-injunction-granted</link>
-      <guid isPermaLink="true">https://ulsanlawyer.kr/cases/automobile-disposition-prohibition-injunction-granted</guid>
-      <pubDate>Thu, 12 Nov 2026 15:00:00 GMT</pubDate>
-      <category>민사·가처분</category>
-      <description>분쟁 중 상대방이 자동차를 처분해 권리 실현이 어려워질 우려가 있던 사안에서 자동차처분금지가처분을 신청해 인용 결정을 받은 사례입니다.</description>
     </item>
   </channel>
 </rss>
