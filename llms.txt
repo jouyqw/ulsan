@@ -30,6 +30,30 @@
 
 ## 분야별 칼럼
 
+### 상속
+
+- [경주상속변호사 농지와 종중 재산, 상속에서 갈리는 지점](https://ulsanlawyer.kr/columns/gyeongju-inheritance-land) (2026-12-07): 경주 상속에서 자주 걸리는 농지 소유 한도와 종중 재산의 경계, 분할 대상에서 빠지는 재산을 정리했습니다.
+- [울산상속변호사 한정승인 기간, 3개월을 쓰는 순서](https://ulsanlawyer.kr/columns/ulsan-inheritance-limited-acceptance-order) (2026-11-04): 한정승인 기간 3개월을 주 단위로 쓰는 순서와 연장 신청 시점, 기간이 지난 뒤 특별한정승인이 되는 경우를 정리했습니다.
+- [울산상속변호사 상속재산분할협의, 깨지는 지점과 심판청구 기준](https://ulsanlawyer.kr/columns/inheritance-division-agreement) (2026-10-15): 협의가 깨지는 지점과 심판청구로 넘어가는 기준, 기여분·특별수익 주장에 필요한 자료를 정리했습니다.
+- [울산상속변호사 상속포기 순위, 빚은 어디까지 넘어갈까](https://ulsanlawyer.kr/columns/inheritance-renunciation-order) (2026-10-15): 내가 상속을 포기하면 빚은 사라지지 않고 다음 순위로 넘어갑니다. 번지는 경로와 가족이 함께 정리해야 하는 순서를 정리했습니다.
+- [울산상속변호사 한정승인 절차, 빚이 얼마인지 모를 때](https://ulsanlawyer.kr/columns/inheritance-limited-acceptance) (2026-10-14): 돌아가신 분의 빚 규모를 모를 때 선택하는 한정승인. 3개월 기산점과 특별한정승인, 신고 뒤에 남는 청산 절차를 정리했습니다.
+- [울산상속변호사 상담 전, 가족 간 상속분쟁에서 먼저 확인할 자료](https://ulsanlawyer.kr/columns/ulsan-inheritance-lawyer-family-dispute) (2026-10-05): 상속분쟁은 감정적인 주장보다 상속인, 재산, 채무, 생전 증여와 기여 자료를 먼저 확정해야 해결의 출발점을 잡을 수 있습니다.
+- [울산상속변호사 유류분 청구 기간, 놓치기 전에 확인할 것](https://ulsanlawyer.kr/columns/ulsan-inheritance-lawyer-reserved-portion-deadline) (2026-09-14): 유류분은 억울하다는 마음만으로 인정되지 않습니다. 기간 제한과 생전 증여 자료, 부족액 계산을 먼저 확인해야 합니다.
+- [울산상속변호사 상속재산분할과 유류분, 가족 다툼을 조정한 사례](https://ulsanlawyer.kr/columns/ulsan-inheritance-division-reserved-portion-case) (2026-09-13): 상속 분쟁은 가족 감정과 돈의 흐름이 함께 얽힙니다. 재산 목록, 증여 내역, 특별수익, 기여분을 자료로 나누어야 조정 가능성이 열립니다.
+
+### 산재
+
+- [울산산재변호사 산업안전보건법 위반 조사, 사업주 책임은 어디까지일까](https://ulsanlawyer.kr/columns/ulsan-industrial-safety-act) (2026-12-07): 산업안전보건법 위반 조사가 시작되는 경로와 사업주·현장 책임자 중 누가 입건되는지, 과태료와 형사처벌이 갈리는 지점을 정리했습니다.
+- [포항산재변호사 하청 소속 제철 현장 산재, 신청 주체는 누구일까](https://ulsanlawyer.kr/columns/pohang-industrial-accident) (2026-12-02): 제철 현장에서 하청 소속으로 재해를 입었을 때 산재 신청 주체와 보험관계의 기준, 원청 책임을 따로 보는 이유를 정리했습니다.
+- [산재처리방법 요양급여부터 휴업급여까지, 회사 책임은 따로입니다](https://ulsanlawyer.kr/columns/industrial-accident-vs-civil-claim) (2026-11-27): 요양급여 신청부터 휴업급여, 요양종결까지의 처리 순서와 그 안에서 회사 책임을 따로 물어야 하는 시점을 정리했습니다.
+- [산재신청 요양급여 신청부터 승인까지, 회사가 반대할 때](https://ulsanlawyer.kr/columns/industrial-accident-claim-steps) (2026-11-26): 요양급여 신청서 제출부터 승인까지의 순서와 처리 기간, 회사가 산재에 반대하거나 공상 처리를 권할 때의 대응을 정리했습니다.
+- [중대재해처벌법 적용 범위, 산업안전보건법과 어디서 겹칠까](https://ulsanlawyer.kr/columns/serious-accident-act-scope) (2026-11-26): 중대재해처벌법이 적용되는 사업장과 중대산업재해의 기준, 산업안전보건법과 겹치는 지점과 갈리는 지점을 정리했습니다.
+- [울산산재변호사 업무상 사망 유족급여, 과로사와 직업병은 어떻게 입증할까](https://ulsanlawyer.kr/columns/industrial-accident-death) (2026-10-30): 업무상 사망으로 인정되는 범위와 유족급여·장의비 청구 절차, 과로사와 직업병에서 입증이 갈리는 지점을 정리했습니다.
+- [울산산재변호사 장해등급 판정, 낮게 나왔을 때 다투는 순서](https://ulsanlawyer.kr/columns/industrial-accident-disability) (2026-10-29): 장해등급이 정해지는 기준과 낮게 나왔을 때 다투는 방법, 그리고 추가상병과 재요양 신청의 순서를 정리했습니다.
+- [울산산재변호사 산재와 손해배상, 둘 다 받을 수 있을까](https://ulsanlawyer.kr/columns/industrial-accident-vs-damages) (2026-10-19): 산재 승인을 받은 뒤에도 회사에 손해배상을 청구할 수 있는 경우와, 보험급여와 겹쳐 공제되는 항목을 정리했습니다.
+- [울산산재변호사 산재 불승인 대응, 심사청구부터 행정소송까지](https://ulsanlawyer.kr/columns/industrial-accident-appeal) (2026-10-16): 산재 불승인 통지를 받은 뒤의 심사청구·재심사청구·행정소송 순서와 각 단계에서 놓치면 안 되는 기한을 정리했습니다.
+- [울산산재변호사 산재 인정 기준, 업무상 재해는 어디까지일까](https://ulsanlawyer.kr/columns/industrial-accident-recognition) (2026-10-16): 업무상 재해로 인정되는 범위와 불승인이 나오는 이유, 그리고 출퇴근 재해와 질병 산재가 어디서 갈리는지 정리했습니다.
+
 ### 이혼
 
 - [김해이혼변호사 가사사건 관할은 창원지방법원, 조정은 어디서 열릴까](https://ulsanlawyer.kr/columns/gimhae-divorce-procedure) (2026-12-04): 김해 부부의 이혼은 창원지방법원 가사재판부에서 심리됩니다. 주소 이력으로 관할을 먼저 확인하고, 조정기일에 낼 조건을 준비합니다.
@@ -131,18 +155,6 @@
 - [울산법률상담 처음 받을 때, 변호사사무실 방문 전 준비할 것](https://ulsanlawyer.kr/columns/ulsan-legal-consultation-first-visit) (2026-09-14): 법률상담은 자료가 정리될수록 정확해집니다. 방문 전 사건 경위, 증거, 원하는 결과를 나누어 준비하면 상담의 밀도가 달라집니다.
 - [사무장·상담실장 없는 직접 상담이 중요한 이유](https://ulsanlawyer.kr/columns/direct-consultation) (2026-06-23): 초기 법률 판단을 누가 하느냐에 따라 대응 방향이 달라질 수 있습니다.
 
-### 산재
-
-- [포항산재변호사 하청 소속 제철 현장 산재, 신청 주체는 누구일까](https://ulsanlawyer.kr/columns/pohang-industrial-accident) (2026-12-02): 제철 현장에서 하청 소속으로 재해를 입었을 때 산재 신청 주체와 보험관계의 기준, 원청 책임을 따로 보는 이유를 정리했습니다.
-- [산재처리방법 요양급여부터 휴업급여까지, 회사 책임은 따로입니다](https://ulsanlawyer.kr/columns/industrial-accident-vs-civil-claim) (2026-11-27): 요양급여 신청부터 휴업급여, 요양종결까지의 처리 순서와 그 안에서 회사 책임을 따로 물어야 하는 시점을 정리했습니다.
-- [산재신청 요양급여 신청부터 승인까지, 회사가 반대할 때](https://ulsanlawyer.kr/columns/industrial-accident-claim-steps) (2026-11-26): 요양급여 신청서 제출부터 승인까지의 순서와 처리 기간, 회사가 산재에 반대하거나 공상 처리를 권할 때의 대응을 정리했습니다.
-- [중대재해처벌법 적용 범위, 산업안전보건법과 어디서 겹칠까](https://ulsanlawyer.kr/columns/serious-accident-act-scope) (2026-11-26): 중대재해처벌법이 적용되는 사업장과 중대산업재해의 기준, 산업안전보건법과 겹치는 지점과 갈리는 지점을 정리했습니다.
-- [울산산재변호사 업무상 사망 유족급여, 과로사와 직업병은 어떻게 입증할까](https://ulsanlawyer.kr/columns/industrial-accident-death) (2026-10-30): 업무상 사망으로 인정되는 범위와 유족급여·장의비 청구 절차, 과로사와 직업병에서 입증이 갈리는 지점을 정리했습니다.
-- [울산산재변호사 장해등급 판정, 낮게 나왔을 때 다투는 순서](https://ulsanlawyer.kr/columns/industrial-accident-disability) (2026-10-29): 장해등급이 정해지는 기준과 낮게 나왔을 때 다투는 방법, 그리고 추가상병과 재요양 신청의 순서를 정리했습니다.
-- [울산산재변호사 산재와 손해배상, 둘 다 받을 수 있을까](https://ulsanlawyer.kr/columns/industrial-accident-vs-damages) (2026-10-19): 산재 승인을 받은 뒤에도 회사에 손해배상을 청구할 수 있는 경우와, 보험급여와 겹쳐 공제되는 항목을 정리했습니다.
-- [울산산재변호사 산재 불승인 대응, 심사청구부터 행정소송까지](https://ulsanlawyer.kr/columns/industrial-accident-appeal) (2026-10-16): 산재 불승인 통지를 받은 뒤의 심사청구·재심사청구·행정소송 순서와 각 단계에서 놓치면 안 되는 기한을 정리했습니다.
-- [울산산재변호사 산재 인정 기준, 업무상 재해는 어디까지일까](https://ulsanlawyer.kr/columns/industrial-accident-recognition) (2026-10-16): 업무상 재해로 인정되는 범위와 불승인이 나오는 이유, 그리고 출퇴근 재해와 질병 산재가 어디서 갈리는지 정리했습니다.
-
 ### 교통사고
 
 - [울산교통사고변호사 보험으로 끝나는 사고와 형사가 붙는 사고](https://ulsanlawyer.kr/columns/traffic-accident-criminal-line) (2026-11-30): 같은 교통사고라도 어떤 사건은 보험 접수로 끝나고 어떤 사건은 형사절차로 넘어갑니다. 그 경계가 어디서 갈리는지 정리했습니다.
@@ -233,16 +245,6 @@
 - [울산학교폭력변호사 학폭이 형사사건이 될 때, 촉법소년과 소년보호사건](https://ulsanlawyer.kr/columns/school-violence-to-criminal) (2026-10-23): 학교 절차가 끝나도 수사는 따로 남습니다. 나이에서 갈리는 분기점과 소년보호사건의 무게를 정리했습니다.
 - [울산학교폭력변호사 학폭 처분 불복, 생활기록부 기재와 90일 기한](https://ulsanlawyer.kr/columns/school-violence-appeal) (2026-10-22): 학폭 처분에 불복할지 정하는 기준은 호수 자체가 아니라 기록에 남는 방식과 남은 날짜입니다.
 - [울산학교폭력변호사 학폭 증거 정리, 심의위원회에 무엇을 낼까](https://ulsanlawyer.kr/columns/school-violence-evidence) (2026-10-22): 학폭 자료는 양이 아니라 날짜와 출처에서 힘이 생깁니다. 모으는 순서와 정리 방법을 정리했습니다.
-
-### 상속
-
-- [울산상속변호사 한정승인 기간, 3개월을 쓰는 순서](https://ulsanlawyer.kr/columns/ulsan-inheritance-limited-acceptance-order) (2026-11-04): 한정승인 기간 3개월을 주 단위로 쓰는 순서와 연장 신청 시점, 기간이 지난 뒤 특별한정승인이 되는 경우를 정리했습니다.
-- [울산상속변호사 상속재산분할협의, 깨지는 지점과 심판청구 기준](https://ulsanlawyer.kr/columns/inheritance-division-agreement) (2026-10-15): 협의가 깨지는 지점과 심판청구로 넘어가는 기준, 기여분·특별수익 주장에 필요한 자료를 정리했습니다.
-- [울산상속변호사 상속포기 순위, 빚은 어디까지 넘어갈까](https://ulsanlawyer.kr/columns/inheritance-renunciation-order) (2026-10-15): 내가 상속을 포기하면 빚은 사라지지 않고 다음 순위로 넘어갑니다. 번지는 경로와 가족이 함께 정리해야 하는 순서를 정리했습니다.
-- [울산상속변호사 한정승인 절차, 빚이 얼마인지 모를 때](https://ulsanlawyer.kr/columns/inheritance-limited-acceptance) (2026-10-14): 돌아가신 분의 빚 규모를 모를 때 선택하는 한정승인. 3개월 기산점과 특별한정승인, 신고 뒤에 남는 청산 절차를 정리했습니다.
-- [울산상속변호사 상담 전, 가족 간 상속분쟁에서 먼저 확인할 자료](https://ulsanlawyer.kr/columns/ulsan-inheritance-lawyer-family-dispute) (2026-10-05): 상속분쟁은 감정적인 주장보다 상속인, 재산, 채무, 생전 증여와 기여 자료를 먼저 확정해야 해결의 출발점을 잡을 수 있습니다.
-- [울산상속변호사 유류분 청구 기간, 놓치기 전에 확인할 것](https://ulsanlawyer.kr/columns/ulsan-inheritance-lawyer-reserved-portion-deadline) (2026-09-14): 유류분은 억울하다는 마음만으로 인정되지 않습니다. 기간 제한과 생전 증여 자료, 부족액 계산을 먼저 확인해야 합니다.
-- [울산상속변호사 상속재산분할과 유류분, 가족 다툼을 조정한 사례](https://ulsanlawyer.kr/columns/ulsan-inheritance-division-reserved-portion-case) (2026-09-13): 상속 분쟁은 가족 감정과 돈의 흐름이 함께 얽힙니다. 재산 목록, 증여 내역, 특별수익, 기여분을 자료로 나누어야 조정 가능성이 열립니다.
 
 ### 상간소송
 
