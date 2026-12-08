@@ -5,8 +5,24 @@
     <link>https://ulsanlawyer.kr/</link>
     <description>울산 형사·민사·이혼·성범죄·부동산 사건의 법률 칼럼과 성공사례</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 06 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:00:00 GMT</lastBuildDate>
     <atom:link href="https://ulsanlawyer.kr/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>울산산재변호사 중대재해처벌법 적용 규모와 경영책임자는 누구일까</title>
+      <link>https://ulsanlawyer.kr/columns/ulsan-serious-accident-act</link>
+      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-serious-accident-act</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+      <category>산재 칼럼</category>
+      <description>중대재해처벌법 대상인지 가르는 상시근로자 수를 어떻게 세는지, 파견·하청·임원이 어디에 들어가는지 정리했습니다. 사업 단위로 인원을 보는 이유와 경영책임자가 직함이 아니라 권한으로 정해지는 기준, 안전보건 담당 임원을 두었을 때의 책임 범위도 함께 짚었습니다.</description>
+    </item>
+    <item>
+      <title>울산산재변호사 산재보험으로 되는 것과 안 되는 것</title>
+      <link>https://ulsanlawyer.kr/columns/ulsan-workers-comp-basics</link>
+      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-workers-comp-basics</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+      <category>산재 칼럼</category>
+      <description>산재보험이 적용되는 사업과 사람의 범위, 요양급여부터 유족급여까지 나오는 급여의 종류, 반대로 산재보험에서 빠지는 사적 행위와 출퇴근 일탈을 정리했습니다. 회사 동의나 4대보험 가입 여부가 승인에 어떤 영향을 주는지도 함께 짚었습니다.</description>
+    </item>
     <item>
       <title>경주상속변호사 농지와 종중 재산, 상속에서 갈리는 지점</title>
       <link>https://ulsanlawyer.kr/columns/gyeongju-inheritance-land</link>
@@ -230,22 +246,6 @@
       <pubDate>Tue, 17 Nov 2026 15:00:00 GMT</pubDate>
       <category>학교폭력 칼럼</category>
       <description>1호 서면사과부터 9호 퇴학까지 조치가 실제로 갈리는 기준, 학교생활기록부에 기재되는 조치와 기재가 유보되는 조치의 차이, 졸업 전 삭제 심의와 졸업 후까지 남는 조치를 사례 유형과 함께 정리했습니다.</description>
-    </item>
-    <item>
-      <title>울산학폭변호사 학폭신고 연락을 받은 날, 아이에게 먼저 물을 것</title>
-      <link>https://ulsanlawyer.kr/columns/school-violence-report-first</link>
-      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/school-violence-report-first</guid>
-      <pubDate>Tue, 17 Nov 2026 15:00:00 GMT</pubDate>
-      <category>학교폭력 칼럼</category>
-      <description>학폭신고가 접수됐다는 연락을 받은 당일 보호자가 확인할 것, 아이에게 물어야 할 질문과 물으면 안 되는 질문, 상대 학생이나 상대 보호자에게 직접 연락했을 때 학폭위 판단에서 어떻게 읽히는지 정리했습니다.</description>
-    </item>
-    <item>
-      <title>울산학폭변호사 학폭위 절차, 신고 접수부터 심의·처분까지</title>
-      <link>https://ulsanlawyer.kr/columns/school-violence-committee-procedure</link>
-      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/school-violence-committee-procedure</guid>
-      <pubDate>Mon, 16 Nov 2026 15:00:00 GMT</pubDate>
-      <category>학교폭력 칼럼</category>
-      <description>신고가 접수된 날부터 조치 통보까지 날짜가 어떻게 흘러가는지, 학교장 자체해결로 끝나는 선과 심의위원회로 올라가는 선은 무엇으로 갈리는지, 각 단계에서 보호자가 낼 수 있는 자료를 순서대로 정리했습니다.</description>
     </item>
   </channel>
 </rss>
