@@ -5,8 +5,24 @@
     <link>https://ulsanlawyer.kr/</link>
     <description>울산 형사·민사·이혼·성범죄·부동산 사건의 법률 칼럼과 성공사례</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 07 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:00:00 GMT</lastBuildDate>
     <atom:link href="https://ulsanlawyer.kr/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>울산노동변호사 연차수당 미지급, 퇴사한 뒤에도 청구할 수 있을까</title>
+      <link>https://ulsanlawyer.kr/columns/ulsan-annual-leave-dispute</link>
+      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-annual-leave-dispute</guid>
+      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+      <category>노동 칼럼</category>
+      <description>퇴직한 뒤 미사용 연차수당을 청구할 수 있는 범위와 일수 계산 방법, 사용촉진 절차가 있었을 때 수당이 사라지는 조건, 금품청산 14일과 3년 시효를 순서대로 정리했습니다.</description>
+    </item>
+    <item>
+      <title>울산노동변호사 포괄임금제라도 못 덮는 수당, 계산서를 받아 보는 법</title>
+      <link>https://ulsanlawyer.kr/columns/ulsan-comprehensive-wage</link>
+      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-comprehensive-wage</guid>
+      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+      <category>노동 칼럼</category>
+      <description>급여에 수당이 다 들어 있다는 약정이 어디까지 인정되는지, 연장·야간·휴일 가산과 연차수당·퇴직금은 그 안에 포함될 수 있는지, 명세서와 근태 기록으로 차액을 계산해 보는 순서를 정리했습니다.</description>
+    </item>
     <item>
       <title>울산산재변호사 중대재해처벌법 적용 규모와 경영책임자는 누구일까</title>
       <link>https://ulsanlawyer.kr/columns/ulsan-serious-accident-act</link>
@@ -230,22 +246,6 @@
       <pubDate>Thu, 19 Nov 2026 15:00:00 GMT</pubDate>
       <category>성범죄 칼럼</category>
       <description>성범죄 혐의로 수사기관 연락을 받은 날 확인할 신분과 죄명, 전화 통화에서 말할 범위, 사건을 네 덩어리로 나눠 진술 방향을 정하는 방법, 기억이 흐린 부분을 다루는 요령까지 순서대로 정리했습니다.</description>
-    </item>
-    <item>
-      <title>울산이혼변호사 재산분할 기여도, 통장·대출·부모 도움은 어떻게 증명할까</title>
-      <link>https://ulsanlawyer.kr/columns/ulsan-divorce-lawyer-property-share</link>
-      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-divorce-lawyer-property-share</guid>
-      <pubDate>Wed, 18 Nov 2026 15:00:00 GMT</pubDate>
-      <category>이혼소송 칼럼</category>
-      <description>재산분할에서 기여도를 다투는 자료가 어디서 나오는지 정리했습니다. 통장 거래내역을 뽑는 범위, 대출 상환 흐름이 비율에 미치는 영향, 부모가 보태 준 돈의 성격을 가르는 기준과 자료가 없을 때 쓰는 절차까지 설명합니다.</description>
-    </item>
-    <item>
-      <title>울산부동산변호사 전세보증금 못 받을 때, 내용증명부터 소송까지의 기간</title>
-      <link>https://ulsanlawyer.kr/columns/ulsan-realestate-lawyer-jeonse-deposit</link>
-      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-realestate-lawyer-jeonse-deposit</guid>
-      <pubDate>Wed, 18 Nov 2026 15:00:00 GMT</pubDate>
-      <category>부동산 칼럼</category>
-      <description>계약 종료 통지와 내용증명 작성에서 임차권등기명령, 보증금반환소송까지 각 단계가 실제로 몇 주 몇 달 걸리는지, 그리고 지연이자와 등기 비용을 누가 부담하는지 정리했습니다.</description>
     </item>
   </channel>
 </rss>
