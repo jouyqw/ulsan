@@ -30,15 +30,10 @@
 
 ## 분야별 칼럼
 
-### 노동
-
-- [울산노동변호사 연차수당 미지급, 퇴사한 뒤에도 청구할 수 있을까](https://ulsanlawyer.kr/columns/ulsan-annual-leave-dispute) (2026-12-09): 퇴사 후에도 미사용 연차수당을 청구할 수 있는 범위와, 일수·금액·기한에서 다툼이 생기는 지점을 정리했습니다.
-- [울산노동변호사 포괄임금제라도 못 덮는 수당, 계산서를 받아 보는 법](https://ulsanlawyer.kr/columns/ulsan-comprehensive-wage) (2026-12-09): 포괄임금 약정이 유효하게 인정되는 범위와 그래도 따로 남는 항목, 차액을 계산해 보는 순서를 정리했습니다.
-- [울산노동변호사 부당해고 구제신청, 3개월과 권고사직의 경계](https://ulsanlawyer.kr/columns/unfair-dismissal-remedy) (2026-10-21): 부당해고를 다투는 절차와 3개월 기한, 그리고 권고사직과 해고가 갈리는 지점을 정리했습니다.
-- [울산노동변호사 체불임금 받는 순서, 노동청 진정과 민사소송](https://ulsanlawyer.kr/columns/unpaid-wage-recovery) (2026-10-20): 체불임금을 받는 절차를 노동청 진정, 민사소송, 대지급금 순서로 나누어 무엇을 먼저 해야 하는지 정리했습니다.
-
 ### 산재
 
+- [울산산재변호사 출퇴근 재해 산재보험, 인정되는 경로와 벗어나는 경로](https://ulsanlawyer.kr/columns/ulsan-commute-accident-claim) (2026-12-10): 출퇴근 중 사고가 산재보험으로 인정되는 요건과 통상적인 경로를 벗어났을 때의 판단 기준을 정리했습니다.
+- [울산산재변호사 하청 근로자 산재, 원청에 물을 수 있는 범위](https://ulsanlawyer.kr/columns/ulsan-subcontract-accident) (2026-12-10): 하청 소속 근로자가 다쳤을 때 산재보험 외에 원청에 물을 수 있는 책임의 범위와, 책임이 갈리는 기준을 정리했습니다.
 - [울산산재변호사 중대재해처벌법 적용 규모와 경영책임자는 누구일까](https://ulsanlawyer.kr/columns/ulsan-serious-accident-act) (2026-12-08): 중대재해처벌법 적용 여부를 가르는 상시근로자 산정 방법과, 경영책임자로 누가 특정되는지를 기준별로 정리했습니다.
 - [울산산재변호사 산재보험으로 되는 것과 안 되는 것](https://ulsanlawyer.kr/columns/ulsan-workers-comp-basics) (2026-12-08): 산재보험이 적용되는 범위와 나오는 급여, 반대로 산재보험에서 빠지는 경우를 회사 동의 문제부터 정리했습니다.
 - [울산산재변호사 산업안전보건법 위반 조사, 사업주 책임은 어디까지일까](https://ulsanlawyer.kr/columns/ulsan-industrial-safety-act) (2026-12-07): 산업안전보건법 위반 조사가 시작되는 경로와 사업주·현장 책임자 중 누가 입건되는지, 과태료와 형사처벌이 갈리는 지점을 정리했습니다.
@@ -51,6 +46,13 @@
 - [울산산재변호사 산재와 손해배상, 둘 다 받을 수 있을까](https://ulsanlawyer.kr/columns/industrial-accident-vs-damages) (2026-10-19): 산재 승인을 받은 뒤에도 회사에 손해배상을 청구할 수 있는 경우와, 보험급여와 겹쳐 공제되는 항목을 정리했습니다.
 - [울산산재변호사 산재 불승인 대응, 심사청구부터 행정소송까지](https://ulsanlawyer.kr/columns/industrial-accident-appeal) (2026-10-16): 산재 불승인 통지를 받은 뒤의 심사청구·재심사청구·행정소송 순서와 각 단계에서 놓치면 안 되는 기한을 정리했습니다.
 - [울산산재변호사 산재 인정 기준, 업무상 재해는 어디까지일까](https://ulsanlawyer.kr/columns/industrial-accident-recognition) (2026-10-16): 업무상 재해로 인정되는 범위와 불승인이 나오는 이유, 그리고 출퇴근 재해와 질병 산재가 어디서 갈리는지 정리했습니다.
+
+### 노동
+
+- [울산노동변호사 연차수당 미지급, 퇴사한 뒤에도 청구할 수 있을까](https://ulsanlawyer.kr/columns/ulsan-annual-leave-dispute) (2026-12-09): 퇴사 후에도 미사용 연차수당을 청구할 수 있는 범위와, 일수·금액·기한에서 다툼이 생기는 지점을 정리했습니다.
+- [울산노동변호사 포괄임금제라도 못 덮는 수당, 계산서를 받아 보는 법](https://ulsanlawyer.kr/columns/ulsan-comprehensive-wage) (2026-12-09): 포괄임금 약정이 유효하게 인정되는 범위와 그래도 따로 남는 항목, 차액을 계산해 보는 순서를 정리했습니다.
+- [울산노동변호사 부당해고 구제신청, 3개월과 권고사직의 경계](https://ulsanlawyer.kr/columns/unfair-dismissal-remedy) (2026-10-21): 부당해고를 다투는 절차와 3개월 기한, 그리고 권고사직과 해고가 갈리는 지점을 정리했습니다.
+- [울산노동변호사 체불임금 받는 순서, 노동청 진정과 민사소송](https://ulsanlawyer.kr/columns/unpaid-wage-recovery) (2026-10-20): 체불임금을 받는 절차를 노동청 진정, 민사소송, 대지급금 순서로 나누어 무엇을 먼저 해야 하는지 정리했습니다.
 
 ### 상속
 
