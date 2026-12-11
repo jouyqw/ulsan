@@ -5,8 +5,24 @@
     <link>https://ulsanlawyer.kr/</link>
     <description>울산 형사·민사·이혼·성범죄·부동산 사건의 법률 칼럼과 성공사례</description>
     <language>ko-KR</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:00:00 GMT</lastBuildDate>
     <atom:link href="https://ulsanlawyer.kr/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>울산형사변호사 수사기록 정보공개청구, 언제부터 열람되고 무엇이 가려질까</title>
+      <link>https://ulsanlawyer.kr/columns/ulsan-info-disclosure-request</link>
+      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-info-disclosure-request</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>형사사건 칼럼</category>
+      <description>수사 중과 처분 후, 기소 후로 나뉘는 수사기록 열람 시점과 실제로 받을 수 있는 서류의 범위, 개인정보와 참고인 진술이 가려지는 이유, 비공개 결정을 받았을 때의 이의신청과 행정심판 기한을 정리했습니다.</description>
+    </item>
+    <item>
+      <title>울산산재변호사 퇴사 뒤 직업병, 산재보험 신청과 입증 기록</title>
+      <link>https://ulsanlawyer.kr/columns/ulsan-occupational-disease</link>
+      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-occupational-disease</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+      <category>산재 칼럼</category>
+      <description>퇴직한 뒤에 직업병 진단을 받았을 때 산재보험을 신청할 수 있는지, 소멸시효 3년과 5년의 기산점은 어디인지 정리했습니다. 종사 이력과 작업환경 자료를 어떻게 모으고 사업장이 폐업한 경우에는 무엇으로 대신하는지 함께 짚었습니다.</description>
+    </item>
     <item>
       <title>울산산재변호사 출퇴근 재해 산재보험, 인정되는 경로와 벗어나는 경로</title>
       <link>https://ulsanlawyer.kr/columns/ulsan-commute-accident-claim</link>
@@ -230,22 +246,6 @@
       <pubDate>Mon, 23 Nov 2026 15:00:00 GMT</pubDate>
       <category>형사사건 칼럼</category>
       <description>출석 일시를 조정해 달라고 요청하는 방법과 받아들여지는 사유, 연기가 오히려 불리해지는 선, 혼자 가도 되는 사건과 변호인이 함께 가야 하는 사건의 구분, 참여 신청 시점과 가족 동석의 한계를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>울산음주운전변호사 면허취소 구제와 형사절차, 어느 기한이 먼저 올까</title>
-      <link>https://ulsanlawyer.kr/columns/ulsan-dui-lawyer-license-revoke</link>
-      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-dui-lawyer-license-revoke</guid>
-      <pubDate>Sun, 22 Nov 2026 15:00:00 GMT</pubDate>
-      <category>음주운전 칼럼</category>
-      <description>음주운전으로 면허가 취소되면 행정 구제와 형사 절차가 동시에 굴러갑니다. 이의신청 60일, 행정심판 90일, 약식명령 7일처럼 서로 다른 기한이 어떤 순서로 찾아오는지와 먼저 손대야 할 쪽을 정리했습니다.</description>
-    </item>
-    <item>
-      <title>울산교통사고변호사 과실비율이 갈리는 자리와 블랙박스의 범위</title>
-      <link>https://ulsanlawyer.kr/columns/ulsan-traffic-lawyer-fault-ratio</link>
-      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-traffic-lawyer-fault-ratio</guid>
-      <pubDate>Sun, 22 Nov 2026 15:00:00 GMT</pubDate>
-      <category>교통사고 칼럼</category>
-      <description>교차로 진입 선후, 진로변경, 신호 전환, 보행자 사고처럼 비율이 실제로 갈리는 자리를 유형별로 정리하고, 블랙박스 영상이 증명해 주는 범위와 화각·각도 때문에 증명하지 못하는 부분을 함께 짚었습니다.</description>
     </item>
   </channel>
 </rss>
