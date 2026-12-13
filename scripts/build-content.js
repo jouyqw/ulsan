@@ -637,6 +637,9 @@ function articlePage(item, type, all = []) {
   const imageBlock = item.image
     ? `<figure class="article-proof-image"><img src="../${escapeHtml(item.image)}" alt="${escapeHtml(item.imageAlt || item.title)}" loading="lazy" decoding="async"><figcaption>${escapeHtml(item.result || item.category || '성공사례')}</figcaption></figure>`
     : '';
+  const judgmentImageBlock = item.judgmentImage
+    ? `<figure class="article-proof-image article-judgment-image"><img src="../${escapeHtml(item.judgmentImage)}" alt="${escapeHtml(item.judgmentImageAlt || `${item.title} 판결문`)}" loading="lazy" decoding="async"><figcaption>${escapeHtml(item.judgmentImageCaption || '개인정보를 가린 실제 판결문')}</figcaption></figure>`
+    : '';
   const consultImageBlock = item.consultImage
     ? `<figure class="article-consult-image"><img src="../${escapeHtml(item.consultImage)}" alt="${escapeHtml(item.consultImageAlt || '변호사 직접 상담 안내')}" loading="lazy" decoding="async"></figure>`
     : '';
@@ -696,6 +699,7 @@ function articlePage(item, type, all = []) {
             <article class="article-body">
                 ${consultImageBlock}
                 ${imageBlock}
+                ${judgmentImageBlock}
                 ${lawyerBlock}
                 ${markdownToHtml(item.body)}
                 <p class="article-disclaimer">이 글은 일반적인 법률 정보 제공을 위한 자료이며, 개별 사건의 결과를 보장하지 않습니다. 구체적인 대응은 사실관계와 증거에 따라 달라질 수 있습니다.</p>

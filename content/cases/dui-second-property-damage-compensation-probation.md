@@ -7,6 +7,9 @@ date: "2026-12-13"
 slug: "dui-second-property-damage-compensation-probation"
 image: "assets/images/success/dui-second-property-damage-compensation-probation.webp"
 imageAlt: "울산 음주운전 2회 물피사고 피해보전 징역 1년 6개월 집행유예 2년 성공사례"
+judgmentImage: "assets/images/success/dui-second-property-damage-judgment-redacted.webp"
+judgmentImageAlt: "개인정보를 가린 음주운전 2회 물피사고 징역 1년 6개월 집행유예 2년 판결문"
+judgmentImageCaption: "개인정보를 비식별 처리한 실제 판결문"
 keywords: ["울산음주운전변호사", "울산음주운전전문변호사", "음주운전 2진아웃 집행유예", "음주운전 물피사고", "물피사고 합의", "울산교통사고변호사"]
 summary: "두 번째 음주운전 중 물적 피해 사고가 발생했지만 피해자와 합의하고 피해보전 및 재범 방지 자료를 정리해 징역 1년 6개월·집행유예 2년을 받은 사례입니다."
 ---
