@@ -5,8 +5,16 @@
     <link>https://ulsanlawyer.kr/</link>
     <description>울산 형사·민사·이혼·성범죄·부동산 사건의 법률 칼럼과 성공사례</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 10 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:00:00 GMT</lastBuildDate>
     <atom:link href="https://ulsanlawyer.kr/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>음주운전 2회 물피사고, 피해보전 후 집행유예를 받은 사례</title>
+      <link>https://ulsanlawyer.kr/cases/dui-second-property-damage-compensation-probation</link>
+      <guid isPermaLink="true">https://ulsanlawyer.kr/cases/dui-second-property-damage-compensation-probation</guid>
+      <pubDate>Sat, 12 Dec 2026 15:00:00 GMT</pubDate>
+      <category>음주운전·교통사고</category>
+      <description>두 번째 음주운전 중 물적 피해 사고까지 발생한 사건에서 피해자와 합의하고 피해를 보전한 뒤 징역 1년 6개월, 집행유예 2년을 선고받은 사례입니다.</description>
+    </item>
     <item>
       <title>울산형사변호사 수사기록 정보공개청구, 언제부터 열람되고 무엇이 가려질까</title>
       <link>https://ulsanlawyer.kr/columns/ulsan-info-disclosure-request</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 23 Nov 2026 15:00:00 GMT</pubDate>
       <category>민사소송 칼럼</category>
       <description>소액사건으로 처리되는 금액 범위와 이행권고결정·1회 변론 같은 절차의 특징, 본인이 직접 진행해도 무리가 없는 사건과 변호사를 붙여야 하는 사건이 갈리는 지점을 순서대로 정리했습니다.</description>
-    </item>
-    <item>
-      <title>울산형사변호사 출석요구서를 받은 날, 일정 조율과 동행 여부부터 정합니다</title>
-      <link>https://ulsanlawyer.kr/columns/ulsan-criminal-lawyer-summons-day</link>
-      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-criminal-lawyer-summons-day</guid>
-      <pubDate>Mon, 23 Nov 2026 15:00:00 GMT</pubDate>
-      <category>형사사건 칼럼</category>
-      <description>출석 일시를 조정해 달라고 요청하는 방법과 받아들여지는 사유, 연기가 오히려 불리해지는 선, 혼자 가도 되는 사건과 변호인이 함께 가야 하는 사건의 구분, 참여 신청 시점과 가족 동석의 한계를 정리했습니다.</description>
     </item>
   </channel>
 </rss>
