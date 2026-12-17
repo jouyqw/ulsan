@@ -5,8 +5,24 @@
     <link>https://ulsanlawyer.kr/</link>
     <description>울산 형사·민사·이혼·성범죄·부동산 사건의 법률 칼럼과 성공사례</description>
     <language>ko-KR</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:00:00 GMT</lastBuildDate>
     <atom:link href="https://ulsanlawyer.kr/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>울산음주운전변호사 음주측정거부, 수치보다 무거워지는 자리</title>
+      <link>https://ulsanlawyer.kr/columns/ulsan-dui-measurement-refusal</link>
+      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-dui-measurement-refusal</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>음주운전 칼럼</category>
+      <description>음주측정거부와 수치별 음주운전의 법정형을 나란히 놓고 어느 구간에서 거부가 더 무거워지는지, 현장에서 거부로 처리되는 장면과 거부가 성립하지 않을 수 있는 사정, 조사 전에 정리할 자료를 설명합니다.</description>
+    </item>
+    <item>
+      <title>울산음주운전변호사 연말 단속에 걸린 그날 밤, 할 일과 하지 말 일</title>
+      <link>https://ulsanlawyer.kr/columns/ulsan-dui-year-end-crackdown</link>
+      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-dui-year-end-crackdown</guid>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 GMT</pubDate>
+      <category>음주운전 칼럼</category>
+      <description>음주운전 단속 직후 측정 수치 확인과 채혈 요구, 서류에 서명하기 전 볼 것, 귀가 뒤 시각 기록과 자료 보존, 그리고 추가 음주·차량 이동·동승자 바꾸기처럼 그 자리에서 사건을 무겁게 만드는 행동을 순서대로 정리했습니다.</description>
+    </item>
     <item>
       <title>울산산재변호사 산재 형사와 민사가 갈릴 때, 합의는 어디에 영향을 줄까</title>
       <link>https://ulsanlawyer.kr/columns/ulsan-accident-criminal-civil</link>
@@ -230,22 +246,6 @@
       <pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
       <category>교통사고 칼럼</category>
       <description>사람이 다쳤는지, 어떤 위반이 섞였는지, 사고 직후 현장에서 무엇을 했는지에 따라 같은 사고가 보험 종결로 끝나기도 하고 형사절차로 넘어가기도 합니다. 그 경계를 가르는 기준과 연락을 받은 뒤 확인할 순서를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>혼인기간 2년 재산분할 3:7 방어, 친권·양육권까지 확보한 사례</title>
-      <link>https://ulsanlawyer.kr/cases/short-marriage-property-division-custody-defense</link>
-      <guid isPermaLink="true">https://ulsanlawyer.kr/cases/short-marriage-property-division-custody-defense</guid>
-      <pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
-      <category>이혼·재산분할</category>
-      <description>혼인기간 약 2년의 이혼소송에서 재산분할을 청구받은 피고를 대리해 피고 70% 비율로 방어하고, 친권·양육권과 사전처분에서도 원하는 결과를 확보한 사례입니다.</description>
-    </item>
-    <item>
-      <title>산재처리방법 요양급여부터 휴업급여까지, 회사 책임은 따로입니다</title>
-      <link>https://ulsanlawyer.kr/columns/industrial-accident-vs-civil-claim</link>
-      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/industrial-accident-vs-civil-claim</guid>
-      <pubDate>Thu, 26 Nov 2026 15:00:00 GMT</pubDate>
-      <category>산재 칼럼</category>
-      <description>재해가 난 날부터 요양급여 신청, 산재휴업급여 수령, 요양종결까지의 처리 순서를 정리하고, 그 흐름 안에서 회사를 상대로 한 손해배상을 언제 따로 검토해야 하는지 짚었습니다. 공상처리 제안과 합의서 문구에서 생기는 문제도 함께 다룹니다.</description>
     </item>
   </channel>
 </rss>
