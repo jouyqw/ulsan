@@ -5,8 +5,24 @@
     <link>https://ulsanlawyer.kr/</link>
     <description>울산 형사·민사·이혼·성범죄·부동산 사건의 법률 칼럼과 성공사례</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:00:00 GMT</lastBuildDate>
     <atom:link href="https://ulsanlawyer.kr/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>울산음주운전변호사 음주운전초범, 선처받는 사정과 못 받는 사정</title>
+      <link>https://ulsanlawyer.kr/columns/ulsan-dui-first-offense</link>
+      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-dui-first-offense</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>음주운전 칼럼</category>
+      <description>음주운전 초범 사건이 울산에서 경찰서·검찰·법원으로 넘어가는 흐름과, 초범이라는 사정이 유리하게 고려되는 경우와 그렇지 않은 경우, 처분 전에 준비할 자료를 정리했습니다.</description>
+    </item>
+    <item>
+      <title>울산음주운전변호사 윤창호법, 지금 적용되는 기준과 그동안 바뀐 점</title>
+      <link>https://ulsanlawyer.kr/columns/ulsan-yunchangho-act-now</link>
+      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-yunchangho-act-now</guid>
+      <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+      <category>음주운전 칼럼</category>
+      <description>윤창호법이 처음 만든 기준 가운데 지금도 살아 있는 것과 위헌 결정 뒤 10년 기준으로 고쳐진 재범 가중, 술타기 처벌과 음주운전 방지장치 조건부 면허처럼 최근 더해진 제도까지 시점별로 정리했습니다.</description>
+    </item>
     <item>
       <title>울산음주운전변호사 음주운전면허취소, 울산경찰청과 법원으로 갈리는 길</title>
       <link>https://ulsanlawyer.kr/columns/ulsan-dui-license-revocation-relief</link>
@@ -230,22 +246,6 @@
       <pubDate>Tue, 01 Dec 2026 15:00:00 GMT</pubDate>
       <category>산재 칼럼</category>
       <description>제철소 협력업체 소속으로 다쳤을 때 산재 신청을 누구 이름으로, 어느 사업장 기준으로 하는지 정리했습니다. 원청과 하청 중 보험관계의 기준이 되는 쪽, 파견과 위장도급에서 갈리는 지점, 원청에 대한 손해배상이 따로 가는 이유를 함께 짚었습니다.</description>
-    </item>
-    <item>
-      <title>포항형사변호사 출석요구서를 받고 첫 조사까지, 순서대로 할 일</title>
-      <link>https://ulsanlawyer.kr/columns/pohang-criminal-summons</link>
-      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/pohang-criminal-summons</guid>
-      <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
-      <category>형사사건 칼럼</category>
-      <description>포항남부·북부경찰서에서 출석요구서를 받았을 때 먼저 확인할 세 줄, 출석 날짜를 조율하는 방법과 조사일까지 정리할 사실관계, 조사 당일 변호인 참여와 임의제출 범위를 날짜 순서로 적었습니다.</description>
-    </item>
-    <item>
-      <title>포항변호사 포항 사건은 왜 울산지방법원으로 오지 않을까</title>
-      <link>https://ulsanlawyer.kr/columns/pohang-lawyer-court-guide</link>
-      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/pohang-lawyer-court-guide</guid>
-      <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
-      <category>법률상담 칼럼</category>
-      <description>포항에서 생긴 사건이 대구지방법원 포항지원과 포항지청으로 가는 이유, 포항남부·북부경찰서와 해양경찰로 갈리는 수사 경로, 울산에서 상담하며 포항 절차를 진행할 때 정리할 순서를 적었습니다.</description>
     </item>
   </channel>
 </rss>
