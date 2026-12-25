@@ -371,6 +371,14 @@ const bank = JSON.parse(fs.readFileSync(BANK, 'utf8')).topics;
 const usedSlugs = new Set(all.map((c) => c.slug));
 const free = bank.filter((t) => !usedSlugs.has(t.slug));
 
+const BANK_LEFT = free.length;
+// 2026-12-25 배정표 잔여를 남긴다 — 중앙 감시(publish-watch)가 이 숫자를 읽어
+// 20개 밑이면 알린다. 바닥난 뒤에 알면 이미 발행이 끊긴 뒤다.
+try {
+  fs.writeFileSync(path.join(ROOT, '.bank-left'),
+    JSON.stringify({ left: BANK_LEFT, at: new Date().toISOString() }) + '\n');
+} catch { }
+
 const need = FORCE || (pending.length < THRESHOLD ? Math.min(MAX_ADD, TARGET - pending.length) : 0);
 if (need <= 0) { log(`예약 ${pending.length}편 — 보충 불필요(기준 ${THRESHOLD})`); process.exit(0); }
 

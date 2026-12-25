@@ -3,3 +3,6 @@ node_modules/
 # 칼럼 자동 보충의 로컬 상태. 추적하면 매번 ff-only 병합을 막는다.
 refill.log
 .refill.lock
+
+# 배정표 잔여(중앙 감시가 읽는 로컬 기록) — 저장소에 올리지 않는다
+.bank-left
