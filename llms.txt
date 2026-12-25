@@ -32,6 +32,7 @@
 
 ### 음주운전
 
+- [울산음주운전변호사 음주운전사고로 사람이 다쳤다면, 달라지는 절차](https://ulsanlawyer.kr/columns/ulsan-dui-accident-injury) (2026-12-25): 음주운전사고로 사람이 다치면 죄명·수사 부서·합의·면허가 모두 달라집니다. 무엇이 바뀌는지 순서대로 정리했습니다.
 - [울산음주운전변호사 자전거음주운전, 킥보드와 처벌이 갈리는 지점](https://ulsanlawyer.kr/columns/ulsan-bicycle-scooter-dui) (2026-12-24): 자전거·킥보드 음주운전도 처벌됩니다. 범칙금으로 끝나는 경우와 형사사건이 되는 경우를 나눠 정리했습니다.
 - [울산음주운전변호사 음주운전초범, 선처받는 사정과 못 받는 사정](https://ulsanlawyer.kr/columns/ulsan-dui-first-offense) (2026-12-21): 음주운전 초범이라도 결과는 같지 않습니다. 선처로 이어지는 사정과 초범이어도 무거워지는 사정을 나눠 정리했습니다.
 - [울산음주운전변호사 윤창호법, 지금 적용되는 기준과 그동안 바뀐 점](https://ulsanlawyer.kr/columns/ulsan-yunchangho-act-now) (2026-12-21): 윤창호법 가운데 지금도 적용되는 기준과 위헌 결정·법 개정으로 달라진 부분을 시점별로 정리했습니다.
@@ -59,6 +60,16 @@
 - [울산음주운전변호사 혈중알코올농도별 처벌 기준과 대응 순서](https://ulsanlawyer.kr/columns/ulsan-dui-penalty-standard-by-level) (2026-08-07): 음주운전은 수치 한 자리 차이로 결과가 크게 달라집니다. 구간별 처벌과 행정처분, 그리고 적발 직후 해야 할 일을 정리했습니다.
 - [4회 음주전과·검찰 실형 구형에도 벌금형을 이끌어낸 전략적 변론 사례](https://ulsanlawyer.kr/columns/drunk-driving-fourth-fine) (2026-06-24): 음주운전 전력 4회와 재판 중 재범이라는 최악의 조건에서 검찰 실형 구형을 넘고 벌금 400만 원을 이끌어낸 사례입니다.
 - [음주측정거부, 3회 음주운전 전력과 실형 전력에도 집행유예를 받은 사례](https://ulsanlawyer.kr/columns/drunk-refusal-probation) (2026-06-24): 음주운전 전과 3회와 실형 전력까지 있었던 음주측정거부 사건에서, 재범 방지 구조와 양형자료를 설계해 집행유예를 이끌어낸 사례입니다.
+
+### 노동
+
+- [울산노동변호사 퇴직금지급기준, 1년과 주 15시간에서 갈리는 다툼](https://ulsanlawyer.kr/columns/ulsan-severance-pay-standard) (2026-12-25): 퇴직금이 언제부터 생기는지, 금액은 어떻게 정해지는지, 회사와 다툼이 생기는 지점을 정리했습니다.
+- [울산노동변호사 임금체불 진정, 노동청에 넣기 전에 모아 둘 것](https://ulsanlawyer.kr/columns/ulsan-wage-arrears-complaint) (2026-12-15): 노동청에 임금체불 진정을 넣기 전에 떼어 둘 서류와 체불액을 항목별로 특정하는 방법을 정리했습니다.
+- [울산노동변호사 산업안전보건교육 미실시 과태료, 사업주가 챙길 기록](https://ulsanlawyer.kr/columns/ulsan-safety-education-fine) (2026-12-14): 안전보건교육 미실시 과태료가 부과되는 구조와, 교육을 했는데도 인정받지 못하는 지점을 기록 중심으로 정리했습니다.
+- [울산노동변호사 연차수당 미지급, 퇴사한 뒤에도 청구할 수 있을까](https://ulsanlawyer.kr/columns/ulsan-annual-leave-dispute) (2026-12-09): 퇴사 후에도 미사용 연차수당을 청구할 수 있는 범위와, 일수·금액·기한에서 다툼이 생기는 지점을 정리했습니다.
+- [울산노동변호사 포괄임금제라도 못 덮는 수당, 계산서를 받아 보는 법](https://ulsanlawyer.kr/columns/ulsan-comprehensive-wage) (2026-12-09): 포괄임금 약정이 유효하게 인정되는 범위와 그래도 따로 남는 항목, 차액을 계산해 보는 순서를 정리했습니다.
+- [울산노동변호사 부당해고 구제신청, 3개월과 권고사직의 경계](https://ulsanlawyer.kr/columns/unfair-dismissal-remedy) (2026-10-21): 부당해고를 다투는 절차와 3개월 기한, 그리고 권고사직과 해고가 갈리는 지점을 정리했습니다.
+- [울산노동변호사 체불임금 받는 순서, 노동청 진정과 민사소송](https://ulsanlawyer.kr/columns/unpaid-wage-recovery) (2026-10-20): 체불임금을 받는 절차를 노동청 진정, 민사소송, 대지급금 순서로 나누어 무엇을 먼저 해야 하는지 정리했습니다.
 
 ### 교통사고
 
@@ -99,15 +110,6 @@
 - [울산산재변호사 산재와 손해배상, 둘 다 받을 수 있을까](https://ulsanlawyer.kr/columns/industrial-accident-vs-damages) (2026-10-19): 산재 승인을 받은 뒤에도 회사에 손해배상을 청구할 수 있는 경우와, 보험급여와 겹쳐 공제되는 항목을 정리했습니다.
 - [울산산재변호사 산재 불승인 대응, 심사청구부터 행정소송까지](https://ulsanlawyer.kr/columns/industrial-accident-appeal) (2026-10-16): 산재 불승인 통지를 받은 뒤의 심사청구·재심사청구·행정소송 순서와 각 단계에서 놓치면 안 되는 기한을 정리했습니다.
 - [울산산재변호사 산재 인정 기준, 업무상 재해는 어디까지일까](https://ulsanlawyer.kr/columns/industrial-accident-recognition) (2026-10-16): 업무상 재해로 인정되는 범위와 불승인이 나오는 이유, 그리고 출퇴근 재해와 질병 산재가 어디서 갈리는지 정리했습니다.
-
-### 노동
-
-- [울산노동변호사 임금체불 진정, 노동청에 넣기 전에 모아 둘 것](https://ulsanlawyer.kr/columns/ulsan-wage-arrears-complaint) (2026-12-15): 노동청에 임금체불 진정을 넣기 전에 떼어 둘 서류와 체불액을 항목별로 특정하는 방법을 정리했습니다.
-- [울산노동변호사 산업안전보건교육 미실시 과태료, 사업주가 챙길 기록](https://ulsanlawyer.kr/columns/ulsan-safety-education-fine) (2026-12-14): 안전보건교육 미실시 과태료가 부과되는 구조와, 교육을 했는데도 인정받지 못하는 지점을 기록 중심으로 정리했습니다.
-- [울산노동변호사 연차수당 미지급, 퇴사한 뒤에도 청구할 수 있을까](https://ulsanlawyer.kr/columns/ulsan-annual-leave-dispute) (2026-12-09): 퇴사 후에도 미사용 연차수당을 청구할 수 있는 범위와, 일수·금액·기한에서 다툼이 생기는 지점을 정리했습니다.
-- [울산노동변호사 포괄임금제라도 못 덮는 수당, 계산서를 받아 보는 법](https://ulsanlawyer.kr/columns/ulsan-comprehensive-wage) (2026-12-09): 포괄임금 약정이 유효하게 인정되는 범위와 그래도 따로 남는 항목, 차액을 계산해 보는 순서를 정리했습니다.
-- [울산노동변호사 부당해고 구제신청, 3개월과 권고사직의 경계](https://ulsanlawyer.kr/columns/unfair-dismissal-remedy) (2026-10-21): 부당해고를 다투는 절차와 3개월 기한, 그리고 권고사직과 해고가 갈리는 지점을 정리했습니다.
-- [울산노동변호사 체불임금 받는 순서, 노동청 진정과 민사소송](https://ulsanlawyer.kr/columns/unpaid-wage-recovery) (2026-10-20): 체불임금을 받는 절차를 노동청 진정, 민사소송, 대지급금 순서로 나누어 무엇을 먼저 해야 하는지 정리했습니다.
 
 ### 형사
 
