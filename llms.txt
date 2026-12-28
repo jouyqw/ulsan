@@ -30,6 +30,29 @@
 
 ## 분야별 칼럼
 
+### 산재
+
+- [울산산재변호사 산재처리방법, 회사 동의 없이 진행되는 순서](https://ulsanlawyer.kr/columns/ulsan-industrial-accident-process) (2026-12-28): 산재신청에 회사 동의가 필요한지, 회사 서류와 근로자 신청서의 차이, 하청·건설현장에서 순서가 갈리는 지점을 정리했습니다.
+- [울산산재변호사 산재휴업급여, 하루 얼마를 언제까지 받을까](https://ulsanlawyer.kr/columns/ulsan-industrial-leave-pay) (2026-12-28): 산재로 일하지 못하는 동안 받는 휴업급여의 계산 방식과 지급 기간, 금액이 낮게 잡히는 지점을 정리했습니다.
+- [울산산재변호사 산재 형사와 민사가 갈릴 때, 합의는 어디에 영향을 줄까](https://ulsanlawyer.kr/columns/ulsan-accident-criminal-civil) (2026-12-16): 중대재해에서 형사절차와 민사 손해배상이 동시에 굴러갈 때, 합의의 시점과 문구가 양형과 배상액을 어떻게 가르는지 정리했습니다.
+- [울산산재변호사 장해등급 한 칸 차이, 산재보험 급여를 다시 보는 길](https://ulsanlawyer.kr/columns/ulsan-disability-grade-appeal) (2026-12-15): 장해등급이 낮게 나왔을 때 판정 근거를 확인하는 순서와, 등급 한 칸이 산재보험 급여를 어떻게 바꾸는지 정리했습니다.
+- [울산산재변호사 산재보험 불승인 90일, 기한은 언제부터 셀까](https://ulsanlawyer.kr/columns/ulsan-workers-comp-rejected) (2026-12-14): 산재 불승인 뒤 심사청구·재심사청구의 90일을 어느 날부터 세는지와, 기한이 조용히 닫히는 자리를 정리했습니다.
+- [울산산재변호사 퇴사 뒤 직업병, 산재보험 신청과 입증 기록](https://ulsanlawyer.kr/columns/ulsan-occupational-disease) (2026-12-11): 퇴사 후 직업병 산재 신청이 가능한 범위와 소멸시효의 기산점, 종사 이력·작업환경·의학적 기록을 모으는 순서를 정리했습니다.
+- [울산산재변호사 출퇴근 재해 산재보험, 인정되는 경로와 벗어나는 경로](https://ulsanlawyer.kr/columns/ulsan-commute-accident-claim) (2026-12-10): 출퇴근 중 사고가 산재보험으로 인정되는 요건과 통상적인 경로를 벗어났을 때의 판단 기준을 정리했습니다.
+- [울산산재변호사 하청 근로자 산재, 원청에 물을 수 있는 범위](https://ulsanlawyer.kr/columns/ulsan-subcontract-accident) (2026-12-10): 하청 소속 근로자가 다쳤을 때 산재보험 외에 원청에 물을 수 있는 책임의 범위와, 책임이 갈리는 기준을 정리했습니다.
+- [울산산재변호사 중대재해처벌법 적용 규모와 경영책임자는 누구일까](https://ulsanlawyer.kr/columns/ulsan-serious-accident-act) (2026-12-08): 중대재해처벌법 적용 여부를 가르는 상시근로자 산정 방법과, 경영책임자로 누가 특정되는지를 기준별로 정리했습니다.
+- [울산산재변호사 산재보험으로 되는 것과 안 되는 것](https://ulsanlawyer.kr/columns/ulsan-workers-comp-basics) (2026-12-08): 산재보험이 적용되는 범위와 나오는 급여, 반대로 산재보험에서 빠지는 경우를 회사 동의 문제부터 정리했습니다.
+- [울산산재변호사 산업안전보건법 위반 조사, 사업주 책임은 어디까지일까](https://ulsanlawyer.kr/columns/ulsan-industrial-safety-act) (2026-12-07): 산업안전보건법 위반 조사가 시작되는 경로와 사업주·현장 책임자 중 누가 입건되는지, 과태료와 형사처벌이 갈리는 지점을 정리했습니다.
+- [포항산재변호사 하청 소속 제철 현장 산재, 신청 주체는 누구일까](https://ulsanlawyer.kr/columns/pohang-industrial-accident) (2026-12-02): 제철 현장에서 하청 소속으로 재해를 입었을 때 산재 신청 주체와 보험관계의 기준, 원청 책임을 따로 보는 이유를 정리했습니다.
+- [산재처리방법 요양급여부터 휴업급여까지, 회사 책임은 따로입니다](https://ulsanlawyer.kr/columns/industrial-accident-vs-civil-claim) (2026-11-27): 요양급여 신청부터 휴업급여, 요양종결까지의 처리 순서와 그 안에서 회사 책임을 따로 물어야 하는 시점을 정리했습니다.
+- [산재신청 요양급여 신청부터 승인까지, 회사가 반대할 때](https://ulsanlawyer.kr/columns/industrial-accident-claim-steps) (2026-11-26): 요양급여 신청서 제출부터 승인까지의 순서와 처리 기간, 회사가 산재에 반대하거나 공상 처리를 권할 때의 대응을 정리했습니다.
+- [중대재해처벌법 적용 범위, 산업안전보건법과 어디서 겹칠까](https://ulsanlawyer.kr/columns/serious-accident-act-scope) (2026-11-26): 중대재해처벌법이 적용되는 사업장과 중대산업재해의 기준, 산업안전보건법과 겹치는 지점과 갈리는 지점을 정리했습니다.
+- [울산산재변호사 업무상 사망 유족급여, 과로사와 직업병은 어떻게 입증할까](https://ulsanlawyer.kr/columns/industrial-accident-death) (2026-10-30): 업무상 사망으로 인정되는 범위와 유족급여·장의비 청구 절차, 과로사와 직업병에서 입증이 갈리는 지점을 정리했습니다.
+- [울산산재변호사 장해등급 판정, 낮게 나왔을 때 다투는 순서](https://ulsanlawyer.kr/columns/industrial-accident-disability) (2026-10-29): 장해등급이 정해지는 기준과 낮게 나왔을 때 다투는 방법, 그리고 추가상병과 재요양 신청의 순서를 정리했습니다.
+- [울산산재변호사 산재와 손해배상, 둘 다 받을 수 있을까](https://ulsanlawyer.kr/columns/industrial-accident-vs-damages) (2026-10-19): 산재 승인을 받은 뒤에도 회사에 손해배상을 청구할 수 있는 경우와, 보험급여와 겹쳐 공제되는 항목을 정리했습니다.
+- [울산산재변호사 산재 불승인 대응, 심사청구부터 행정소송까지](https://ulsanlawyer.kr/columns/industrial-accident-appeal) (2026-10-16): 산재 불승인 통지를 받은 뒤의 심사청구·재심사청구·행정소송 순서와 각 단계에서 놓치면 안 되는 기한을 정리했습니다.
+- [울산산재변호사 산재 인정 기준, 업무상 재해는 어디까지일까](https://ulsanlawyer.kr/columns/industrial-accident-recognition) (2026-10-16): 업무상 재해로 인정되는 범위와 불승인이 나오는 이유, 그리고 출퇴근 재해와 질병 산재가 어디서 갈리는지 정리했습니다.
+
 ### 음주운전
 
 - [울산음주운전변호사 음주운전사고로 사람이 다쳤다면, 달라지는 절차](https://ulsanlawyer.kr/columns/ulsan-dui-accident-injury) (2026-12-25): 음주운전사고로 사람이 다치면 죄명·수사 부서·합의·면허가 모두 달라집니다. 무엇이 바뀌는지 순서대로 정리했습니다.
@@ -89,27 +112,6 @@
 - [울산교통사고변호사 12대 중과실, 보험으로 끝나지 않는 사고](https://ulsanlawyer.kr/columns/traffic-12-exceptions) (2026-10-12): 종합보험에 들어 있어도 12대 중과실에 해당하면 형사절차가 따로 진행됩니다. 어디까지가 해당되고 무엇이 갈림길인지 정리했습니다.
 - [울산교통사고변호사 상담 전, 사고 직후 먼저 정리할 7가지](https://ulsanlawyer.kr/columns/ulsan-traffic-accident-lawyer-first-response) (2026-10-05): 교통사고 사건은 사고 직후 확보한 영상과 진술, 피해 회복 순서가 중요합니다. 경찰 연락을 받은 뒤 무엇부터 준비해야 하는지 정리했습니다.
 - [울산교통사고변호사 사망 사고, 형사책임과 피해 회복을 함께 본 사례](https://ulsanlawyer.kr/columns/ulsan-traffic-accident-death-victim-family-settlement) (2026-09-13): 교통사고 사망 사건은 형사책임만 보는 문제가 아닙니다. 사고 원인, 주의의무, 보험 처리, 유족과의 소통을 같은 순서 안에서 정리해야 합니다.
-
-### 산재
-
-- [울산산재변호사 산재 형사와 민사가 갈릴 때, 합의는 어디에 영향을 줄까](https://ulsanlawyer.kr/columns/ulsan-accident-criminal-civil) (2026-12-16): 중대재해에서 형사절차와 민사 손해배상이 동시에 굴러갈 때, 합의의 시점과 문구가 양형과 배상액을 어떻게 가르는지 정리했습니다.
-- [울산산재변호사 장해등급 한 칸 차이, 산재보험 급여를 다시 보는 길](https://ulsanlawyer.kr/columns/ulsan-disability-grade-appeal) (2026-12-15): 장해등급이 낮게 나왔을 때 판정 근거를 확인하는 순서와, 등급 한 칸이 산재보험 급여를 어떻게 바꾸는지 정리했습니다.
-- [울산산재변호사 산재보험 불승인 90일, 기한은 언제부터 셀까](https://ulsanlawyer.kr/columns/ulsan-workers-comp-rejected) (2026-12-14): 산재 불승인 뒤 심사청구·재심사청구의 90일을 어느 날부터 세는지와, 기한이 조용히 닫히는 자리를 정리했습니다.
-- [울산산재변호사 퇴사 뒤 직업병, 산재보험 신청과 입증 기록](https://ulsanlawyer.kr/columns/ulsan-occupational-disease) (2026-12-11): 퇴사 후 직업병 산재 신청이 가능한 범위와 소멸시효의 기산점, 종사 이력·작업환경·의학적 기록을 모으는 순서를 정리했습니다.
-- [울산산재변호사 출퇴근 재해 산재보험, 인정되는 경로와 벗어나는 경로](https://ulsanlawyer.kr/columns/ulsan-commute-accident-claim) (2026-12-10): 출퇴근 중 사고가 산재보험으로 인정되는 요건과 통상적인 경로를 벗어났을 때의 판단 기준을 정리했습니다.
-- [울산산재변호사 하청 근로자 산재, 원청에 물을 수 있는 범위](https://ulsanlawyer.kr/columns/ulsan-subcontract-accident) (2026-12-10): 하청 소속 근로자가 다쳤을 때 산재보험 외에 원청에 물을 수 있는 책임의 범위와, 책임이 갈리는 기준을 정리했습니다.
-- [울산산재변호사 중대재해처벌법 적용 규모와 경영책임자는 누구일까](https://ulsanlawyer.kr/columns/ulsan-serious-accident-act) (2026-12-08): 중대재해처벌법 적용 여부를 가르는 상시근로자 산정 방법과, 경영책임자로 누가 특정되는지를 기준별로 정리했습니다.
-- [울산산재변호사 산재보험으로 되는 것과 안 되는 것](https://ulsanlawyer.kr/columns/ulsan-workers-comp-basics) (2026-12-08): 산재보험이 적용되는 범위와 나오는 급여, 반대로 산재보험에서 빠지는 경우를 회사 동의 문제부터 정리했습니다.
-- [울산산재변호사 산업안전보건법 위반 조사, 사업주 책임은 어디까지일까](https://ulsanlawyer.kr/columns/ulsan-industrial-safety-act) (2026-12-07): 산업안전보건법 위반 조사가 시작되는 경로와 사업주·현장 책임자 중 누가 입건되는지, 과태료와 형사처벌이 갈리는 지점을 정리했습니다.
-- [포항산재변호사 하청 소속 제철 현장 산재, 신청 주체는 누구일까](https://ulsanlawyer.kr/columns/pohang-industrial-accident) (2026-12-02): 제철 현장에서 하청 소속으로 재해를 입었을 때 산재 신청 주체와 보험관계의 기준, 원청 책임을 따로 보는 이유를 정리했습니다.
-- [산재처리방법 요양급여부터 휴업급여까지, 회사 책임은 따로입니다](https://ulsanlawyer.kr/columns/industrial-accident-vs-civil-claim) (2026-11-27): 요양급여 신청부터 휴업급여, 요양종결까지의 처리 순서와 그 안에서 회사 책임을 따로 물어야 하는 시점을 정리했습니다.
-- [산재신청 요양급여 신청부터 승인까지, 회사가 반대할 때](https://ulsanlawyer.kr/columns/industrial-accident-claim-steps) (2026-11-26): 요양급여 신청서 제출부터 승인까지의 순서와 처리 기간, 회사가 산재에 반대하거나 공상 처리를 권할 때의 대응을 정리했습니다.
-- [중대재해처벌법 적용 범위, 산업안전보건법과 어디서 겹칠까](https://ulsanlawyer.kr/columns/serious-accident-act-scope) (2026-11-26): 중대재해처벌법이 적용되는 사업장과 중대산업재해의 기준, 산업안전보건법과 겹치는 지점과 갈리는 지점을 정리했습니다.
-- [울산산재변호사 업무상 사망 유족급여, 과로사와 직업병은 어떻게 입증할까](https://ulsanlawyer.kr/columns/industrial-accident-death) (2026-10-30): 업무상 사망으로 인정되는 범위와 유족급여·장의비 청구 절차, 과로사와 직업병에서 입증이 갈리는 지점을 정리했습니다.
-- [울산산재변호사 장해등급 판정, 낮게 나왔을 때 다투는 순서](https://ulsanlawyer.kr/columns/industrial-accident-disability) (2026-10-29): 장해등급이 정해지는 기준과 낮게 나왔을 때 다투는 방법, 그리고 추가상병과 재요양 신청의 순서를 정리했습니다.
-- [울산산재변호사 산재와 손해배상, 둘 다 받을 수 있을까](https://ulsanlawyer.kr/columns/industrial-accident-vs-damages) (2026-10-19): 산재 승인을 받은 뒤에도 회사에 손해배상을 청구할 수 있는 경우와, 보험급여와 겹쳐 공제되는 항목을 정리했습니다.
-- [울산산재변호사 산재 불승인 대응, 심사청구부터 행정소송까지](https://ulsanlawyer.kr/columns/industrial-accident-appeal) (2026-10-16): 산재 불승인 통지를 받은 뒤의 심사청구·재심사청구·행정소송 순서와 각 단계에서 놓치면 안 되는 기한을 정리했습니다.
-- [울산산재변호사 산재 인정 기준, 업무상 재해는 어디까지일까](https://ulsanlawyer.kr/columns/industrial-accident-recognition) (2026-10-16): 업무상 재해로 인정되는 범위와 불승인이 나오는 이유, 그리고 출퇴근 재해와 질병 산재가 어디서 갈리는지 정리했습니다.
 
 ### 형사
 
