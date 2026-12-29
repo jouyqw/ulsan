@@ -5,8 +5,24 @@
     <link>https://ulsanlawyer.kr/</link>
     <description>울산 형사·민사·이혼·성범죄·부동산 사건의 법률 칼럼과 성공사례</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:00:00 GMT</lastBuildDate>
     <atom:link href="https://ulsanlawyer.kr/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>울산노동변호사 부당해고기준, 면담에서 해고와 권고사직이 갈리는 말</title>
+      <link>https://ulsanlawyer.kr/columns/ulsan-unfair-dismissal-line</link>
+      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-unfair-dismissal-line</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>노동 칼럼</category>
+      <description>해고가 부당한지 판단하는 사유·절차·서면 세 가지 기준과, 권고사직 면담에서 거절할 자유가 있었는지를 가르는 말과 기록, 거절한 뒤 대기발령·업무배제가 이어질 때 볼 점을 정리했습니다.</description>
+    </item>
+    <item>
+      <title>울산노동변호사 임금체불 진정 넣은 뒤, 조사기일부터 송치까지</title>
+      <link>https://ulsanlawyer.kr/columns/ulsan-wage-arrears-steps</link>
+      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-wage-arrears-steps</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+      <category>노동 칼럼</category>
+      <description>임금체불 진정을 접수한 뒤 출석요구와 대질조사, 지급지시와 송치로 이어지는 단계, 조사기일에서 감액 제안과 처벌불원을 다루는 법, 울산 다단계 하도급 현장에서 원청에 책임을 묻는 경우를 정리했습니다.</description>
+    </item>
     <item>
       <title>울산산재변호사 산재처리방법, 회사 동의 없이 진행되는 순서</title>
       <link>https://ulsanlawyer.kr/columns/ulsan-industrial-accident-process</link>
@@ -230,22 +246,6 @@
       <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
       <category>노동 칼럼</category>
       <description>퇴직한 뒤 미사용 연차수당을 청구할 수 있는 범위와 일수 계산 방법, 사용촉진 절차가 있었을 때 수당이 사라지는 조건, 금품청산 14일과 3년 시효를 순서대로 정리했습니다.</description>
-    </item>
-    <item>
-      <title>울산노동변호사 포괄임금제라도 못 덮는 수당, 계산서를 받아 보는 법</title>
-      <link>https://ulsanlawyer.kr/columns/ulsan-comprehensive-wage</link>
-      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-comprehensive-wage</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>노동 칼럼</category>
-      <description>급여에 수당이 다 들어 있다는 약정이 어디까지 인정되는지, 연장·야간·휴일 가산과 연차수당·퇴직금은 그 안에 포함될 수 있는지, 명세서와 근태 기록으로 차액을 계산해 보는 순서를 정리했습니다.</description>
-    </item>
-    <item>
-      <title>울산산재변호사 중대재해처벌법 적용 규모와 경영책임자는 누구일까</title>
-      <link>https://ulsanlawyer.kr/columns/ulsan-serious-accident-act</link>
-      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-serious-accident-act</guid>
-      <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
-      <category>산재 칼럼</category>
-      <description>중대재해처벌법 대상인지 가르는 상시근로자 수를 어떻게 세는지, 파견·하청·임원이 어디에 들어가는지 정리했습니다. 사업 단위로 인원을 보는 이유와 경영책임자가 직함이 아니라 권한으로 정해지는 기준, 안전보건 담당 임원을 두었을 때의 책임 범위도 함께 짚었습니다.</description>
     </item>
   </channel>
 </rss>
