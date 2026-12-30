@@ -5,8 +5,24 @@
     <link>https://ulsanlawyer.kr/</link>
     <description>울산 형사·민사·이혼·성범죄·부동산 사건의 법률 칼럼과 성공사례</description>
     <language>ko-KR</language>
-    <lastBuildDate>Mon, 28 Dec 2026 15:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:00:00 GMT</lastBuildDate>
     <atom:link href="https://ulsanlawyer.kr/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>울산형사변호사 모욕죄 성립요건, 공연성과 특정성이 갈리는 지점</title>
+      <link>https://ulsanlawyer.kr/columns/ulsan-insult-crime-line</link>
+      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-insult-crime-line</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>형사사건 칼럼</category>
+      <description>모욕죄가 성립하려면 무엇이 갖춰져야 하는지, 1:1 메시지와 단체 대화방에서 공연성 판단이 어떻게 달라지는지, 닉네임·집단 표현에서 특정성이 인정되거나 부정되는 기준과 고소기간을 정리했습니다.</description>
+    </item>
+    <item>
+      <title>울산형사변호사 사실적시명예훼손, 사실을 말해도 처벌되는 범위</title>
+      <link>https://ulsanlawyer.kr/columns/ulsan-truth-defamation</link>
+      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-truth-defamation</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+      <category>형사사건 칼럼</category>
+      <description>진실한 내용을 말했는데도 명예훼손이 되는 이유, 공공의 이익으로 처벌을 피할 수 있는 경우와 어려운 경우, 직장·아파트·단체대화방에서 자주 생기는 폭로 사건의 판단 기준과 조사 전에 준비할 자료를 정리했습니다.</description>
+    </item>
     <item>
       <title>울산노동변호사 부당해고기준, 면담에서 해고와 권고사직이 갈리는 말</title>
       <link>https://ulsanlawyer.kr/columns/ulsan-unfair-dismissal-line</link>
@@ -230,22 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
       <category>산재 칼럼</category>
       <description>출퇴근 중 사고가 산재보험으로 인정되는 두 가지 요건과 통상적인 경로·방법의 판단 기준을 정리했습니다. 경로를 벗어나거나 중단했을 때 인정되지 않는 경우, 그래도 예외로 인정되는 행위, 자동차보험과 겹칠 때의 처리 순서도 함께 짚었습니다.</description>
-    </item>
-    <item>
-      <title>울산산재변호사 하청 근로자 산재, 원청에 물을 수 있는 범위</title>
-      <link>https://ulsanlawyer.kr/columns/ulsan-subcontract-accident</link>
-      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-subcontract-accident</guid>
-      <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
-      <category>산재 칼럼</category>
-      <description>하청 소속으로 일하다 다쳤을 때 산재보험과 별개로 원청에 물을 수 있는 책임을 세 갈래로 나누어 정리했습니다. 산업안전보건법이 도급인에게 지우는 안전조치 의무의 범위, 민사 손해배상에서 원청 책임이 인정되는 기준, 책임이 갈리는 지점과 미리 확보해 둘 자료를 함께 짚었습니다.</description>
-    </item>
-    <item>
-      <title>울산노동변호사 연차수당 미지급, 퇴사한 뒤에도 청구할 수 있을까</title>
-      <link>https://ulsanlawyer.kr/columns/ulsan-annual-leave-dispute</link>
-      <guid isPermaLink="true">https://ulsanlawyer.kr/columns/ulsan-annual-leave-dispute</guid>
-      <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
-      <category>노동 칼럼</category>
-      <description>퇴직한 뒤 미사용 연차수당을 청구할 수 있는 범위와 일수 계산 방법, 사용촉진 절차가 있었을 때 수당이 사라지는 조건, 금품청산 14일과 3년 시효를 순서대로 정리했습니다.</description>
     </item>
   </channel>
 </rss>
