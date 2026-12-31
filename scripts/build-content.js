@@ -1202,7 +1202,7 @@ function buildSitemap(columns, cases) {
     .sort()
     .pop() || SITE_UPDATED;
   const staticUrls = [
-    ['/', SITE_UPDATED],
+    ['/', '2026-12-31'],
     ['/lawyer/', SITE_UPDATED],
     ['/criminal/', SITE_UPDATED],
     ['/divorce/', SITE_UPDATED],
