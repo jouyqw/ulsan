@@ -30,6 +30,19 @@
 
 ## 분야별 칼럼
 
+### 상속
+
+- [울산상속변호사 상속포기 기한 석 달, 빚이 있을 때의 선택](https://ulsanlawyer.kr/columns/ulsan-inheritance-renounce) (2026-12-31): 상속포기 석 달 기한의 기산점과, 빚이 있을 때 포기·한정승인 중 무엇을 고를지 판단 기준을 정리했습니다.
+- [울산상속변호사 한정승인과 상속포기, 어느 쪽이 맞는지 가르는 기준](https://ulsanlawyer.kr/columns/ulsan-qualified-acceptance) (2026-12-31): 한정승인과 상속포기 중 무엇을 고를지, 가족 구성과 청산 부담을 기준으로 판단하는 방법을 정리했습니다.
+- [경주상속변호사 농지와 종중 재산, 상속에서 갈리는 지점](https://ulsanlawyer.kr/columns/gyeongju-inheritance-land) (2026-12-07): 경주 상속에서 자주 걸리는 농지 소유 한도와 종중 재산의 경계, 분할 대상에서 빠지는 재산을 정리했습니다.
+- [울산상속변호사 한정승인 기간, 3개월을 쓰는 순서](https://ulsanlawyer.kr/columns/ulsan-inheritance-limited-acceptance-order) (2026-11-04): 한정승인 기간 3개월을 주 단위로 쓰는 순서와 연장 신청 시점, 기간이 지난 뒤 특별한정승인이 되는 경우를 정리했습니다.
+- [울산상속변호사 상속재산분할협의, 깨지는 지점과 심판청구 기준](https://ulsanlawyer.kr/columns/inheritance-division-agreement) (2026-10-15): 협의가 깨지는 지점과 심판청구로 넘어가는 기준, 기여분·특별수익 주장에 필요한 자료를 정리했습니다.
+- [울산상속변호사 상속포기 순위, 빚은 어디까지 넘어갈까](https://ulsanlawyer.kr/columns/inheritance-renunciation-order) (2026-10-15): 내가 상속을 포기하면 빚은 사라지지 않고 다음 순위로 넘어갑니다. 번지는 경로와 가족이 함께 정리해야 하는 순서를 정리했습니다.
+- [울산상속변호사 한정승인 절차, 빚이 얼마인지 모를 때](https://ulsanlawyer.kr/columns/inheritance-limited-acceptance) (2026-10-14): 돌아가신 분의 빚 규모를 모를 때 선택하는 한정승인. 3개월 기산점과 특별한정승인, 신고 뒤에 남는 청산 절차를 정리했습니다.
+- [울산상속변호사 상담 전, 가족 간 상속분쟁에서 먼저 확인할 자료](https://ulsanlawyer.kr/columns/ulsan-inheritance-lawyer-family-dispute) (2026-10-05): 상속분쟁은 감정적인 주장보다 상속인, 재산, 채무, 생전 증여와 기여 자료를 먼저 확정해야 해결의 출발점을 잡을 수 있습니다.
+- [울산상속변호사 유류분 청구 기간, 놓치기 전에 확인할 것](https://ulsanlawyer.kr/columns/ulsan-inheritance-lawyer-reserved-portion-deadline) (2026-09-14): 유류분은 억울하다는 마음만으로 인정되지 않습니다. 기간 제한과 생전 증여 자료, 부족액 계산을 먼저 확인해야 합니다.
+- [울산상속변호사 상속재산분할과 유류분, 가족 다툼을 조정한 사례](https://ulsanlawyer.kr/columns/ulsan-inheritance-division-reserved-portion-case) (2026-09-13): 상속 분쟁은 가족 감정과 돈의 흐름이 함께 얽힙니다. 재산 목록, 증여 내역, 특별수익, 기여분을 자료로 나누어야 조정 가능성이 열립니다.
+
 ### 형사
 
 - [울산형사변호사 모욕죄 성립요건, 공연성과 특정성이 갈리는 지점](https://ulsanlawyer.kr/columns/ulsan-insult-crime-line) (2026-12-30): 같은 욕설이라도 누가 들었는지, 누구를 가리켰는지에 따라 모욕죄 성립이 갈립니다. 두 요건의 경계를 정리했습니다.
@@ -162,17 +175,6 @@
 - [울산교통사고변호사 12대 중과실, 보험으로 끝나지 않는 사고](https://ulsanlawyer.kr/columns/traffic-12-exceptions) (2026-10-12): 종합보험에 들어 있어도 12대 중과실에 해당하면 형사절차가 따로 진행됩니다. 어디까지가 해당되고 무엇이 갈림길인지 정리했습니다.
 - [울산교통사고변호사 상담 전, 사고 직후 먼저 정리할 7가지](https://ulsanlawyer.kr/columns/ulsan-traffic-accident-lawyer-first-response) (2026-10-05): 교통사고 사건은 사고 직후 확보한 영상과 진술, 피해 회복 순서가 중요합니다. 경찰 연락을 받은 뒤 무엇부터 준비해야 하는지 정리했습니다.
 - [울산교통사고변호사 사망 사고, 형사책임과 피해 회복을 함께 본 사례](https://ulsanlawyer.kr/columns/ulsan-traffic-accident-death-victim-family-settlement) (2026-09-13): 교통사고 사망 사건은 형사책임만 보는 문제가 아닙니다. 사고 원인, 주의의무, 보험 처리, 유족과의 소통을 같은 순서 안에서 정리해야 합니다.
-
-### 상속
-
-- [경주상속변호사 농지와 종중 재산, 상속에서 갈리는 지점](https://ulsanlawyer.kr/columns/gyeongju-inheritance-land) (2026-12-07): 경주 상속에서 자주 걸리는 농지 소유 한도와 종중 재산의 경계, 분할 대상에서 빠지는 재산을 정리했습니다.
-- [울산상속변호사 한정승인 기간, 3개월을 쓰는 순서](https://ulsanlawyer.kr/columns/ulsan-inheritance-limited-acceptance-order) (2026-11-04): 한정승인 기간 3개월을 주 단위로 쓰는 순서와 연장 신청 시점, 기간이 지난 뒤 특별한정승인이 되는 경우를 정리했습니다.
-- [울산상속변호사 상속재산분할협의, 깨지는 지점과 심판청구 기준](https://ulsanlawyer.kr/columns/inheritance-division-agreement) (2026-10-15): 협의가 깨지는 지점과 심판청구로 넘어가는 기준, 기여분·특별수익 주장에 필요한 자료를 정리했습니다.
-- [울산상속변호사 상속포기 순위, 빚은 어디까지 넘어갈까](https://ulsanlawyer.kr/columns/inheritance-renunciation-order) (2026-10-15): 내가 상속을 포기하면 빚은 사라지지 않고 다음 순위로 넘어갑니다. 번지는 경로와 가족이 함께 정리해야 하는 순서를 정리했습니다.
-- [울산상속변호사 한정승인 절차, 빚이 얼마인지 모를 때](https://ulsanlawyer.kr/columns/inheritance-limited-acceptance) (2026-10-14): 돌아가신 분의 빚 규모를 모를 때 선택하는 한정승인. 3개월 기산점과 특별한정승인, 신고 뒤에 남는 청산 절차를 정리했습니다.
-- [울산상속변호사 상담 전, 가족 간 상속분쟁에서 먼저 확인할 자료](https://ulsanlawyer.kr/columns/ulsan-inheritance-lawyer-family-dispute) (2026-10-05): 상속분쟁은 감정적인 주장보다 상속인, 재산, 채무, 생전 증여와 기여 자료를 먼저 확정해야 해결의 출발점을 잡을 수 있습니다.
-- [울산상속변호사 유류분 청구 기간, 놓치기 전에 확인할 것](https://ulsanlawyer.kr/columns/ulsan-inheritance-lawyer-reserved-portion-deadline) (2026-09-14): 유류분은 억울하다는 마음만으로 인정되지 않습니다. 기간 제한과 생전 증여 자료, 부족액 계산을 먼저 확인해야 합니다.
-- [울산상속변호사 상속재산분할과 유류분, 가족 다툼을 조정한 사례](https://ulsanlawyer.kr/columns/ulsan-inheritance-division-reserved-portion-case) (2026-09-13): 상속 분쟁은 가족 감정과 돈의 흐름이 함께 얽힙니다. 재산 목록, 증여 내역, 특별수익, 기여분을 자료로 나누어야 조정 가능성이 열립니다.
 
 ### 이혼
 
